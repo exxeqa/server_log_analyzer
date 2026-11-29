@@ -32,5 +32,3 @@ def analyzer():
         for i in logs_stat:
             f.write(i)
         f.write(f"\n{error_codes(logs_stat[0])}\n{ip_check(logs)}")
-
-analyzer()
