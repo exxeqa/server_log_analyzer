@@ -1,10 +1,11 @@
 from generator import logs_gen_menu
 from parser import parser
+from analyzer import analyzer
 
 def start():
     while True:
         try:
-            choose = int(input(f"choose mode\n1.Generate logs\n2.Logs parser\n3.Exit"))
+            choose = int(input(f"choose mode\n1.Generate logs\n2.Logs parser\n3.Logs statistic\n4.Exit"))
             if choose == 1:
                 logs_gen_menu()
                 continue
@@ -12,9 +13,12 @@ def start():
                 parser()
                 continue
             elif choose == 3:
+                analyzer()
+                continue
+            elif choose == 4:
                 break
             else:
-                print("choose must be 1 - 3")
+                print("choose must be 1 - 4")
                 continue
         except ValueError:
             print("Enter a number!")

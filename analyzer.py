@@ -1,4 +1,5 @@
 import ast
+from parser import parser
 
 def ip_check(logs):
     ips = []
@@ -22,7 +23,7 @@ def error_codes(logs_stat):
 #2025-11-27 05:32:19 | 126.17.12.84 | /home | 503 | 110ms --- log_example
 
 def analyzer():
-
+    parser()
     with open(r"C:\server_log_analyzer\data\logs.txt", "r") as file:
         logs = file.readlines()
     with open(r"C:\server_log_analyzer\data\logs_stat.txt", "r") as file:
