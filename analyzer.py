@@ -22,15 +22,14 @@ def error_codes(logs_stat):
 #2025-11-27 05:32:19 | 126.17.12.84 | /home | 503 | 110ms --- log_example
 
 def analyzer():
+
     with open(r"C:\server_log_analyzer\data\logs.txt", "r") as file:
         logs = file.readlines()
-    ip_check(logs)
     with open(r"C:\server_log_analyzer\data\logs_stat.txt", "r") as file:
         logs_stat = file.readlines()
-    error_codes(logs_stat[0])
     with open(r"C:\server_log_analyzer\data\statistic.txt", "w") as f:
-        for i in
-
-
+        for i in logs_stat:
+            f.write(i)
+        f.write(f"\n{error_codes(logs_stat[0])}\n{ip_check(logs)}")
 
 analyzer()
