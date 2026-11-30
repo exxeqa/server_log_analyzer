@@ -13,23 +13,27 @@ def ip_generator():
     return str(ip_address)
 
 def response_generator():
-    range_code = {"1": [(200, 204)],
-                  "2": [(300, 304)],
-                  "3": [(400, 404)],
-                  "4": [(500, 504)],
+    range_code = {"1": [(200, 201)],
+                  "2": [(202, 204)],
+                  "3": [(300, 304)],
+                  "4": [(400, 404)],
+                  "5": [(500, 504)]
     }
     x = random.randint(1,9)
-    if x <= 6:
+    if x <= 5:
         ranges = range_code["1"]
         start, end = random.choice(ranges)
-    elif x == 7:
+    elif x == 6:
         ranges = range_code["2"]
         start, end = random.choice(ranges)
-    elif x == 8:
+    elif x == 7:
         ranges = range_code["3"]
         start, end = random.choice(ranges)
-    elif x == 9:
+    elif x == 8:
         ranges = range_code["4"]
+        start, end = random.choice(ranges)
+    elif x == 9:
+        ranges = range_code["5"]
         start, end = random.choice(ranges)
     response_code = random.randint(start, end)
     return str(response_code)
