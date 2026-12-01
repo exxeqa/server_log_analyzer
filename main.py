@@ -1,7 +1,7 @@
 from generator import logs_gen_menu
 from parser import parser
 from analyzer import analyzer
-from statistics import code_stat_diagram
+from statistics import code_stat_diagram, ping_stat_diagram
 
 def start():
     while True:
@@ -19,7 +19,7 @@ def start():
             elif choose == 4:
                 code_stat_diagram()
             elif choose == 5:
-                break
+                ping_stat_diagram()
             else:
                 print("choose must be 1 - 4")
                 continue
