@@ -25,8 +25,8 @@ def code_stat_diagram():
     cmap = plt.get_cmap('tab20')
     colors = [cmap(i) for i in range(len(codes_diagram))]
 
-    fig, ax = plt.subplots(figsize=(10, 10), facecolor='#1a1a1a')
-    ax.set_facecolor('#1e1e1e')
+    fig, ax = plt.subplots(figsize=(10, 10), facecolor='#000000')
+    ax.set_facecolor('#000000')
 
     wedges, texts, autotexts = ax.pie(
         percents,
@@ -36,7 +36,7 @@ def code_stat_diagram():
         startangle=90,
         pctdistance=0.75,
         labeldistance=1.1,
-        wedgeprops={'edgecolor': '#1e1e1e', 'linewidth': 2},
+        wedgeprops={'edgecolor': '#1e1e1e', 'linewidth': 1},
         textprops={'color': 'white', 'fontsize': 14}
     )
 
@@ -69,14 +69,14 @@ def ping_stat_diagram():
 
     sorted_pings = dict(sorted(pings.items(), key=lambda item: item[1], reverse=True))
 
-    ping_diagram = [f"Code {k}" for k in sorted_pings.keys()]
+    ping_diagram = [f"Ping diapason {k}" for k in sorted_pings.keys()]
     percents = list(sorted_pings.values())
 
     cmap = plt.get_cmap('tab20')
     colors = [cmap(i) for i in range(len(ping_diagram))]
 
-    fig, ax = plt.subplots(figsize=(10, 10), facecolor='#1a1a1a')
-    ax.set_facecolor('#1e1e1e')
+    fig, ax = plt.subplots(figsize=(10, 10), facecolor='#000000')
+    ax.set_facecolor('#000000')
 
     wedges, texts, autotexts = ax.pie(
         percents,
@@ -86,7 +86,7 @@ def ping_stat_diagram():
         startangle=90,
         pctdistance=0.75,
         labeldistance=1.1,
-        wedgeprops={'edgecolor': '#1e1e1e', 'linewidth': 2},
+        wedgeprops={'edgecolor': '#1e1e1e', 'linewidth': 1},
         textprops={'color': 'white', 'fontsize': 14}
     )
 
